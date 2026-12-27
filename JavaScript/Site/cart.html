@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина | Izumi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+    <!-- ХЕДЕР -->
+    <header class="header">
+        <div class="header__line header__line--top"></div>
+        <div class="header__container">
+            <div class="header__top">
+                <div class="header__search">
+                    <form action="catalog.html" method="GET" style="display:flex;width:100%;">
+                        <input type="text" name="search" placeholder="Поиск товаров..." class="header__search-input">
+                        <button type="submit" class="header__search-btn" aria-label="Искать">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+                <div class="header__icons">
+                    <button class="header__icon-btn" id="profile-btn" aria-label="Профиль">
+                        <img src="img/auth.png" alt="Профиль" class="header__icon-img header__icon-img--profile">
+                    </button>
+                    <button class="header__icon-btn" aria-label="Избранное">
+                        <img src="img/fav.png" alt="Избранное" class="header__icon-img header__icon-img--fav">
+                    </button>
+                    <a href="cart.html" class="header__icon-btn cart-counter" aria-label="Корзина"><img src="img/cart.png" alt="Корзина" class="header__icon-img header__icon-img--cart"><span class="count" hidden></span></a>
+                </div>
+            </div>
+            <div class="header__logo">
+                <a href="index.html">
+                    <img src="img/logo.png" alt="Izumi" width="157" height="104">
+                </a>
+            </div>
+            <input type="checkbox" id="burger-toggle" class="header__burger-toggle">
+            <label for="burger-toggle" class="header__burger">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </label>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li><a href="index.html#designs">Каталог дизайнов</a></li>
+                    <li><a href="catalog.html">Каталог продукции</a></li>
+                    <li class="header__menu-spacer"></li>
+                    <li><a href="index.html#onas">О нас</a></li>
+                    <li><a href="profile.html">Мои данные</a></li>
+                    <li><a href="#feedback-popup" id="feedback-link">Обратная связь</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="cart-container"><div class="cart-header"><h1>Корзина</h1></div><div id="cart"></div></div>
+</main>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="footer__strip">
+            <div class="footer__strip-inner">
+                <img src="img/logofon.png" alt="" class="footer__strip-img">
+                <img src="img/logofon.png" alt="" class="footer__strip-img">
+                <img src="img/logofon.png" alt="" class="footer__strip-img">
+                <img src="img/logofon.png" alt="" class="footer__strip-img">
+                <img src="img/logofon.png" alt="" class="footer__strip-img">
+            </div>
+        </div>
+        <div class="footer__main">
+            <div class="footer__container">
+                <a href="#">
+                    <div class="footer__logo">
+                        <img src="img/izumilog.png" alt="Izumi" width="152" height="138">
+                    </div>
+                </a>
+                <div class="footer__columns">
+                    <div class="footer__column">
+                        <h2 class="footer__column-title">Каталог дизайнов</h2>
+                        <ul class="footer__list">
+                            <li><a href="#">Для девочек</a></li>
+                            <li><a href="#">Для женщин</a></li>
+                            <li><a href="#">Для мужчин</a></li>
+                            <li><a href="#">Для взрослых универсальные</a></li>
+                        </ul>
+                        <p class="footer__copyright">© Интернет-магазин Izumi-маркет</p>
+                    </div>
+                    <div class="footer__column">
+                        <h2 class="footer__column-title">Каталог продукции</h2>
+                        <ul class="footer__list">
+                            <li><a href="#">Термосы</a></li>
+                            <li><a href="#">Керамика</a></li>
+                            <li><a href="#">Пластик</a></li>
+                            <li><a href="#">Металлоизделия</a></li>
+                            <li><a href="#">Текстиль</a></li>
+                        </ul>
+                        <a href="#" class="footer__policy">Политика конфиденциальности</a>
+                    </div>
+                    <div class="footer__column">
+                        <h2 class="footer__column-title">Информация</h2>
+                        <ul class="footer__list">
+                            <li><a href="#">О компании</a></li>
+                            <li><a href="#">Сертификаты</a></li>
+                            <li><a href="#">Оплата и доставка</a></li>
+                            <li><a href="#">Контакты</a></li>
+                            <li><a href="faq.html">Вопрос-Ответ</a></li>
+                        </ul>
+                        <a href="#" class="footer__terms">Пользовательское соглашение</a>
+                    </div>
+                    <div class="footer__column">
+                        <h2 class="footer__column-title">Мы в соцсетях</h2>
+                        <ul class="footer__list">
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">ВКонтакте</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- POP-UP ФОРМА ОБРАТНОЙ СВЯЗИ -->
+<div id="feedback-popup" class="feedback-popup">
+    <div class="feedback-popup__content">
+        <a href="#" class="feedback-popup__close">&times;</a>
+        <div class="feedback-popup__header">
+            <h3 class="feedback-popup__title">Обратная связь</h3>
+            <p class="feedback-popup__subtitle">Напишите нам, и мы обязательно ответим</p>
+        </div>
+    
+        <!-- ФОРМА с правильным action -->
+        <form action="process_feedback.php" method="POST" class="feedback-popup__form" id="feedback-form">
+            <div class="feedback-popup__field">
+                <input type="text" id="fb-name" name="fb-name" placeholder="Ваше имя" required>
+            </div>
+            <div class="feedback-popup__field">
+                <input type="email" id="fb-email" name="fb-email" placeholder="Email для ответа" required>
+            </div>
+            <div class="feedback-popup__field">
+                <select id="fb-subject" name="fb-subject" required>
+                    <option value="" disabled selected>Тема обращения</option>
+                    <option value="Заказ и доставка">Заказ и доставка</option>
+                    <option value="Вопрос о товаре">Вопрос о товаре</option>
+                    <option value="Дизайн и персонализация">Дизайн и персонализация</option>
+                    <option value="Сотрудничество">Сотрудничество</option>
+                    <option value="Другое">Другое</option>
+                </select>
+            </div>
+            <div class="feedback-popup__field">
+                <textarea id="fb-message" name="fb-message" rows="4" placeholder="Ваше сообщение..." required></textarea>
+            </div>
+            <label class="feedback-popup__checkbox">
+                <input type="checkbox" id="fb-agree" name="fb-agree" required>
+                <span>Я согласен с <a href="#">политикой обработки данных</a></span>
+            </label>
+            <button type="submit" class="feedback-popup__submit">Отправить сообщение</button>
+        </form>
+    </div>
+</div>
+<!-- ПОПАП ВХОДА/РЕГИСТРАЦИИ -->
+<div id="auth-popup" class="feedback-popup">
+    <div class="feedback-popup__content">
+        <a href="#" class="feedback-popup__close">&times;</a>
+        
+        <!-- Форма ВХОДА -->
+        <div id="login-form-container">
+            <div class="feedback-popup__header">
+                <h3 class="feedback-popup__title">Вход</h3>
+                <p class="feedback-popup__subtitle">Войдите в свой аккаунт</p>
+            </div>
+            <form id="login-form" class="feedback-popup__form">
+                <div class="feedback-popup__field">
+                    <input type="email" id="login-email" placeholder="Email" required>
+                </div>
+                <div class="feedback-popup__field">
+                    <input type="password" id="login-password" placeholder="Пароль" required>
+                </div>
+                <button type="submit" class="feedback-popup__submit">Войти</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">
+                Нет аккаунта? 
+                <a href="#" id="show-register" style="color: #7DB0D9;">Зарегистрироваться</a>
+            </p>
+        </div>
+
+        <!-- Форма РЕГИСТРАЦИИ (скрыта) -->
+        <div id="register-form-container" style="display: none;">
+            <div class="feedback-popup__header">
+                <h3 class="feedback-popup__title">Регистрация</h3>
+                <p class="feedback-popup__subtitle">Создайте новый аккаунт</p>
+            </div>
+            <form id="register-form" class="feedback-popup__form">
+                <div class="feedback-popup__field">
+                    <input type="text" id="reg-name" placeholder="Ваше имя" required>
+                </div>
+                <div class="feedback-popup__field">
+                    <input type="email" id="reg-email" placeholder="Email" required>
+                </div>
+                <div class="feedback-popup__field">
+                    <input type="password" id="reg-password" placeholder="Пароль (мин. 6 символов)" required>
+                </div>
+                <button type="submit" class="feedback-popup__submit">Зарегистрироваться</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">
+                Уже есть аккаунт? 
+                <a href="#" id="show-login" style="color: #7DB0D9;">Войти</a>
+            </p>
+        </div>
+    </div>
+</div>
+<script src="js/script.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

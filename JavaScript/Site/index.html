@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/shop.css">
 </head>
 <body>
     <header class="header">
@@ -32,9 +33,7 @@
     <button class="header__icon-btn" aria-label="Избранное">
         <img src="img/fav.png" alt="Избранное" class="header__icon-img header__icon-img--fav">
     </button>
-    <button class="header__icon-btn" aria-label="Корзина">
-        <img src="img/cart.png" alt="Корзина" class="header__icon-img header__icon-img--cart">
-    </button>
+    <a href="cart.html" class="header__icon-btn cart-counter" aria-label="Корзина"><img src="img/cart.png" alt="Корзина" class="header__icon-img header__icon-img--cart"><span class="count" hidden></span></a>
 </div>
             </div>
             <div class="header__logo">
@@ -51,10 +50,10 @@
             <nav class="header__nav">
                 <ul class="header__menu">
                     <li><a href="#designs">Каталог дизайнов</a></li>
-                    <li><a href="catalog.php">Каталог продукции</a></li>
+                    <li><a href="catalog.html">Каталог продукции</a></li>
                     <li class="header__menu-spacer"></li>
-                    <li><a href="#">О нас</a></li>
-                    <li><a href="faq.php">Вопрос-Ответ</a></li>
+                    <li><a href="profile.html">Мои данные</a></li>
+<li><a href="faq.html">Вопрос-Ответ</a></li>
                     <li><a href="#feedback-popup" id="feedback-link">Обратная связь</a></li>
                 </ul>
             </nav>
@@ -116,109 +115,8 @@
                 <button class="products__arrow" aria-label="Вперёд">›</button>
             </div>
         </div>
-        <div class="products__grid">
-            <!-- Карточка 1 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 1">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <!-- Карточка 2 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 2">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <!-- Карточка 3 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 3">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <!-- Карточка 4 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 4">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <!-- Карточка 5 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 5">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-        </div>
-    </div>
+        <div data-list="is_new"></div>
+</div>
 </section>
 <!-- 4. ПОПУЛЯРНОЕ -->
 <section class="products">
@@ -235,109 +133,8 @@
                 <button class="products__arrow" aria-label="Вперёд">›</button>
             </div>
         </div>
-        <div class="products__grid">
-            <!-- Карточка 1 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 6">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <!-- Карточка 2 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 7">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <!-- Карточка 3 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 8">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <!-- Карточка 4 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 9">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <!-- Карточка 5 -->
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар 10">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-        </div>
-    </div>
+        <div data-list="is_popular"></div>
+</div>
 </section>
 <!-- 5. НАША ПРОДУКЦИЯ -->
 <section id="catalog" class="products">
@@ -346,307 +143,9 @@
             <h2 class="products__heading">Наша продукция</h2>
         </div>
         <!-- Строка 1 -->
-        <div class="products__grid">
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-        </div>
-        <!-- Строка 2 -->
-        <div class="products__grid">
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-        </div>
-        <!-- Строка 3 -->
-        <div class="products__grid">
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-card__image">
-                    <img src="img/product.jpg" alt="Товар">
-                </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
-                        <button class="product-card__fav" aria-label="В избранное">
-                            <img src="img/fav.png" alt="Избранное">
-                        </button>
-                    </div>
-                    <p class="product-card__desc">Краткое описание</p>
-                    <p class="product-card__price">1 200 ₽</p>
-                </div>
-            </div>
-        </div>
-        <!-- Кнопка "Посмотреть все изделия" -->
-        <div class="products__more">
-            <button class="products__more-btn">
-                Посмотреть все изделия
-                <span class="products__more-arrow">▼</span>
-            </button>
-        </div>
-    </div>
+        <div data-list="all"></div>
+<div class="products__more"><a href="catalog.html" class="products__more-btn">Посмотреть все изделия <span class="products__more-arrow">⌄</span></a></div>
+</div>
 </section>
 <section id="designs" class="designs">
     <div class="products__container">
@@ -666,15 +165,12 @@
             <!-- Карточка 1 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/kiddesign.jpg" alt="Товар 6">
+                    <img src="img/mock/design00.jpg" alt="Кейт №1">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Кейт №1</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -685,15 +181,12 @@
             <!-- Карточка 2 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/kiddesign.jpg" alt="Товар 7">
+                    <img src="img/mock/design01.jpg" alt="Кукла Мари №1">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Кукла Мари №1</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -704,15 +197,12 @@
             <!-- Карточка 3 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/kiddesign.jpg" alt="Товар 8">
+                    <img src="img/mock/design02.jpg" alt="Лиза №2">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Лиза №2</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -723,15 +213,12 @@
             <!-- Карточка 4 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/kiddesign.jpg" alt="Товар 9">
+                    <img src="img/mock/design03.jpg" alt="Принцесса №1">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Принцесса №1</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -742,15 +229,12 @@
             <!-- Карточка 5 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/kiddesign.jpg" alt="Товар 10">
+                    <img src="img/mock/design04.jpg" alt="Таня №3">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Таня №3</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -779,15 +263,12 @@
             <!-- Карточка 1 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/womandesign.jpg" alt="Товар 6">
+                    <img src="img/mock/design10.jpg" alt="Лиса с цветами">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Лиса с цветами</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -798,15 +279,12 @@
             <!-- Карточка 2 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/womandesign.jpg" alt="Товар 7">
+                    <img src="img/mock/design11.jpg" alt="Девушка, велосипед и цветы">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Девушка, велосипед и цветы</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -817,15 +295,12 @@
             <!-- Карточка 3 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/womandesign.jpg" alt="Товар 8">
+                    <img src="img/mock/design12.jpg" alt="Зимний вечер">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Зимний вечер</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -836,15 +311,12 @@
             <!-- Карточка 4 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/womandesign.jpg" alt="Товар 9">
+                    <img src="img/mock/design13.jpg" alt="Маки">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Маки</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -855,15 +327,12 @@
             <!-- Карточка 5 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/womandesign.jpg" alt="Товар 10">
+                    <img src="img/mock/design14.jpg" alt="Пионы">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Пионы</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -892,15 +361,12 @@
             <!-- Карточка 1 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/mandesign.jpg" alt="Товар 6">
+                    <img src="img/mock/design20.jpg" alt="Лев">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Лев</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -911,15 +377,12 @@
             <!-- Карточка 2 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/mandesign.jpg" alt="Товар 7">
+                    <img src="img/mock/design21.jpg" alt="Медведь в лесу">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Медведь в лесу</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -930,15 +393,12 @@
             <!-- Карточка 3 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/mandesign.jpg" alt="Товар 8">
+                    <img src="img/mock/design22.jpg" alt="Медведь">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Медведь</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -949,15 +409,12 @@
             <!-- Карточка 4 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/mandesign.jpg" alt="Товар 9">
+                    <img src="img/mock/design23.jpg" alt="Пара волков">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Пара волков</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -968,15 +425,12 @@
             <!-- Карточка 5 -->
             <div class="product-card">
                 <div class="product-card__image">
-                    <img src="img/mandesign.jpg" alt="Товар 10">
+                    <img src="img/mock/design24.jpg" alt="Волки и луна">
                 </div>
-                <div class="product-card__dots">
-                    <span class="product-card__dot active"></span>
-                    <span class="product-card__dot"></span>
-                </div>
+                <div class="product-card__dots"><span class="product-card__dot active"></span><span class="product-card__dot"></span><span class="product-card__dot"></span></div>
                 <div class="product-card__info">
                     <div class="product-card__name-row">
-                        <p class="product-card__name">Название товара</p>
+                        <p class="product-card__name">Волки и луна</p>
                         <button class="product-card__fav" aria-label="В избранное">
                             <img src="img/fav.png" alt="Избранное">
                         </button>
@@ -1188,7 +642,7 @@
         </div>
     
         <!-- ФОРМА с правильным action -->
-        <form action="process_feedback.php" method="POST" class="feedback-popup__form" id="feedback-form">
+        <form class="feedback-popup__form" id="feedback-form">
             <div class="feedback-popup__field">
                 <input type="text" id="fb-name" name="fb-name" placeholder="Ваше имя" required>
             </div>
@@ -1268,5 +722,6 @@
     </div>
 </div>
 <script src="js/script.js"></script>
+<script src="js/shop.js"></script>
 </body>
 </html>
