@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа 18 — Формы, валидация, RegExp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Лабораторная работа №18</h1>
+    <p>Задания 1–3: формы, валидация, регулярные выражения</p>
+</header>
+
+<main>
+
+    <!--  ЗАДАНИЕ 1  -->
+    <section class="card">
+        <h2>Задание 1. Получение данных из полей пользовательских форм</h2>
+
+        <form id="surveyForm">
+            <!-- Текстовые поля -->
+            <fieldset>
+                <legend>Текстовые поля</legend>
+
+                <label for="fullName">ФИО:</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Иванов Иван Иванович">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="user@example.com">
+
+                <label for="age">Возраст:</label>
+                <input type="number" id="age" name="age" min="1" max="120" placeholder="18">
+            </fieldset>
+
+            <!-- Переключатели (radio) -->
+            <fieldset>
+                <legend>Пол</legend>
+                 <label><input type="radio" name="gender" value="female"> Женский</label>
+                <label><input type="radio" name="gender" value="male" checked> Мужской</label>
+            </fieldset>
+
+            <!-- Флажки (checkbox) -->
+            <fieldset>
+                <legend>Любимые языки</legend>
+                <label><input type="checkbox" name="lang" value="JavaScript"> JavaScript</label>
+                <label><input type="checkbox" name="lang" value="Python"> Python</label>
+                <label><input type="checkbox" name="lang" value="C++"> C++</label>
+                <label><input type="checkbox" name="lang" value="Java"> Java</label>
+            </fieldset>
+
+            <!-- Список (select) -->
+            <fieldset>
+                <legend>Список (город)</legend>
+                <label for="city">Выберите город:</label>
+                <select id="city" name="city">
+                    <option value="minsk">Минск</option>
+                    <option value="grodno">Гродно</option>
+                    <option value="brest">Брест</option>
+                    <option value="vitebsk">Витебск</option>
+                    <option value="other">Другой</option>
+                </select>
+
+                <label for="about">О себе (textarea):</label>
+                <textarea id="about" name="about" rows="3" placeholder="Расскажите о себе..."></textarea>
+            </fieldset>
+
+            <!-- Кнопки -->
+            <fieldset>
+                <legend>Кнопки</legend>
+                <button type="submit" id="btnSubmit">Отправить</button>
+                <button type="button" id="btnGetData">Получить данные</button>
+                <button type="reset" id="btnReset">Сбросить</button>
+            </fieldset>
+        </form>
+
+        <!-- Вывод данных -->
+        <div id="output" class="output"></div>
+    </section>
+
+    <!--  ЗАДАНИЕ 2  -->
+    <section class="card">
+        <h2>Задание 2. Валидация пользовательских форм 3 способами</h2>
+
+        <p><strong>Способ 1 — HTML5-атрибуты:</strong> обязательные поля, <code>type</code>,
+           <code>pattern</code>, <code>minlength</code>, <code>maxlength</code>, <code>min/max</code>.</p>
+        <p><strong>Способ 2 — JS-проверки:</strong> пустое поле, формат, наличие символов.</p>
+        <p><strong>Способ 3 — регулярные выражения</strong> в JS.</p>
+
+        <!-- Форма с HTML5-валидацией -->
+        <form id="validationForm" novalidate>
+            <fieldset>
+                <legend>Форма валидации</legend>
+
+                <label for="vName">Имя (только буквы, 2–30 символов):</label>
+                <input type="text" id="vName" name="vName"
+                       required minlength="2" maxlength="30"
+                       pattern="[A-Za-zА-Яа-яЁё\s-]+"
+                       title="Только буквы, пробел и дефис">
+                <span class="hint" id="hintName"></span>
+
+                <label for="vPhone">Телефон (+375-XX-XXX-XX-XX):</label>
+                <input type="tel" id="vPhone" name="vPhone"
+                       required
+                       pattern="\+375-\d{2}-\d{3}-\d{2}-\d{2}"
+                       title="Формат: +375-XX-XXX-XX-XX">
+                <span class="hint" id="hintPhone"></span>
+
+                <label for="vEmail">E-mail:</label>
+                <input type="email" id="vEmail" name="vEmail" required>
+                <span class="hint" id="hintEmail"></span>
+
+                <label for="vPassword">Пароль (мин. 8 символов, буква + цифра):</label>
+                <input type="password" id="vPassword" name="vPassword"
+                       required minlength="8">
+                <span class="hint" id="hintPassword"></span>
+
+                <label for="vConfirm">Подтверждение пароля:</label>
+                <input type="password" id="vConfirm" name="vConfirm" required>
+                <span class="hint" id="hintConfirm"></span>
+
+                <button type="submit" id="btnValidate">Проверить форму</button>
+            </fieldset>
+        </form>
+
+        <div id="validationOutput" class="output"></div>
+    </section>
+
+    <!--  ЗАДАНИЕ 3  -->
+    <section class="card">
+        <h2>Задание 3. Объект RegExp и регулярные выражения</h2>
+
+        <div class="regex-demo">
+            <label for="regexInput">Строка для тестирования:</label>
+            <textarea id="regexInput" rows="3">Example 123, test@mail.ru, +375-99-123-45-67, Hello World!</textarea>
+
+            <label for="regexPattern">Регулярное выражение (без слэшей):</label>
+            <input type="text" id="regexPattern" value="\d+">
+
+            <label for="regexFlags">Флаги (g, i, m, s, u):</label>
+            <input type="text" id="regexFlags" value="g">
+
+            <div class="btn-row">
+                <button type="button" id="btnTest">test()</button>
+                <button type="button" id="btnExec">exec()</button>
+                <button type="button" id="btnMatch">match()</button>
+                <button type="button" id="btnSearch">search()</button>
+                <button type="button" id="btnReplace">replace()</button>
+                <button type="button" id="btnSplit">split()</button>
+            </div>
+
+            <div id="regexOutput" class="output"></div>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
